@@ -1,0 +1,9 @@
+groq
+fastapi
+uvicorn[standard]
+streamlit
+pydantic
+python-dotenv
+requests
+aiohttp
+typing-extensions
